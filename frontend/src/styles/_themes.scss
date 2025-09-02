@@ -34,7 +34,7 @@ $dark: (
 
 
 :root {
-  @each $k, $v in $light {
+  @each $v, $k in $light {
     --#{$k}: #{$v};
   }
 }
